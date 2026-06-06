@@ -1,0 +1,156 @@
+.swipe-deck {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.swipe-progress {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.liked-count {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.swipe-hints {
+  height: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hint {
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 4px 16px;
+  border-radius: 20px;
+  animation: pop 0.2s ease;
+}
+
+.hint.like {
+  color: #1a8f4a;
+  background: #e8f8ef;
+}
+
+.hint.skip {
+  color: #e74c3c;
+  background: #fdecea;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.swipe-card-wrap {
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.swipe-card {
+  will-change: transform;
+}
+
+.swipe-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 8px 0;
+}
+
+.action-btn {
+  width: 56px;
+  height: 56px;
+  border: none;
+  border-radius: 50%;
+  font-size: 1.4rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.15s, box-shadow 0.15s;
+  box-shadow: var(--shadow-sm);
+}
+
+.action-btn:active:not(:disabled) {
+  transform: scale(0.9);
+}
+
+.action-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.action-btn.skip {
+  background: #fff;
+  color: #e74c3c;
+  border: 2px solid #fdecea;
+}
+
+.action-btn.prev {
+  width: 44px;
+  height: 44px;
+  font-size: 1.1rem;
+  background: var(--surface);
+  color: var(--text-secondary);
+}
+
+.action-btn.like {
+  background: var(--primary);
+  color: #fff;
+  width: 64px;
+  height: 64px;
+  font-size: 1.6rem;
+  box-shadow: 0 4px 16px rgba(255, 107, 53, 0.4);
+}
+
+.swipe-guide {
+  text-align: center;
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.liked-list {
+  margin-top: 8px;
+  padding: 14px;
+  background: var(--surface);
+  border-radius: 14px;
+  box-shadow: var(--shadow-sm);
+}
+
+.liked-list h3 {
+  margin: 0 0 10px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.liked-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.88rem;
+}
+
+.liked-item:last-child {
+  border-bottom: none;
+}
+
+.liked-region {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}

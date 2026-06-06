@@ -1,0 +1,248 @@
+.restaurant-card {
+  background: var(--surface);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.restaurant-card.compact {
+  padding: 16px;
+  border-radius: 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.card-top {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.card-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.card-name {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--text-primary);
+}
+
+.card-region {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.status-badge {
+  flex-shrink: 0;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.status-open {
+  background: #e8f8ef;
+  color: #1a8f4a;
+}
+
+.status-closing {
+  background: #fff4e5;
+  color: #c67600;
+}
+
+.status-break {
+  background: #eef0ff;
+  color: #4a56c6;
+}
+
+.status-closed {
+  background: #f3f3f3;
+  color: #888;
+}
+
+.menu-match {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: linear-gradient(135deg, #fff5f0, #ffe8dc);
+  border-radius: 12px;
+  font-size: 0.9rem;
+  color: var(--primary-dark);
+}
+
+.menu-match-icon {
+  font-size: 1.1rem;
+}
+
+.card-highlight {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.card-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 0.85rem;
+}
+
+.rating {
+  color: #f5a623;
+  font-weight: 700;
+}
+
+.reviews {
+  color: var(--text-muted);
+}
+
+.price {
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.queue-badge {
+  padding: 2px 8px;
+  border-radius: 8px;
+  background: #e8f8ef;
+  color: #1a8f4a;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.queue-badge.low {
+  background: #fff4e5;
+  color: #c67600;
+}
+
+.card-hours {
+  display: flex;
+  gap: 10px;
+  padding: 12px;
+  background: var(--bg);
+  border-radius: 12px;
+}
+
+.hours-icon {
+  font-size: 1rem;
+}
+
+.hours-detail {
+  margin: 0;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.hours-summary {
+  margin: 2px 0 0;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.card-menus {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.menu-tag {
+  padding: 4px 10px;
+  border-radius: 10px;
+  background: var(--bg);
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.menu-tag.highlight {
+  background: var(--primary);
+  color: #fff;
+  font-weight: 600;
+}
+
+.card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.tag {
+  padding: 3px 8px;
+  border-radius: 8px;
+  background: #f0f0f0;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.card-address {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.map-link {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  border-radius: 12px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.map-link:active {
+  background: var(--primary-dark);
+}
+
+.restaurant-card.kakao {
+  border: 1.5px solid #fee8dc;
+}
+
+.distance {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.source-tag {
+  margin-left: 6px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: #fff8e6;
+  color: #c67600;
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.card-category {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.hours-estimated {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.phone {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}

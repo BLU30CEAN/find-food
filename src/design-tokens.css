@@ -1,0 +1,14 @@
+:root {
+  --primary: #ff6b35;
+  --primary-dark: #e55a28;
+  --primary-light: #fff0ea;
+  --bg: #faf8f5;
+  --surface: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #555;
+  --text-muted: #999;
+  --border: #e8e4df;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.1);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
